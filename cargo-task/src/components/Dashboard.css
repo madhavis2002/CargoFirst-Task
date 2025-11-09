@@ -1,0 +1,170 @@
+/* === Layout === */
+.dashboard {
+  display: flex;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #dd4606, #f4fc09);
+}
+
+/* === Sidebar === */
+.sidebar {
+  width: 250px;
+  background: linear-gradient(180deg, #e16709, #e4e806);
+  color: #fff;
+  padding: 25px 20px;
+  box-shadow: 3px 0 12px rgba(0, 0, 0, 0.15);
+}
+
+.sidebar h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+.sidebar a,
+.logout-btn {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.sidebar a:hover,
+.logout-btn:hover {
+  background: rgba(255, 255, 255, 0.25);
+  transform: translateX(5px);
+}
+
+/* === Main Section === */
+.main-content {
+  flex: 1;
+  padding: 25px;
+  background: linear-gradient(180deg, #6d91fb, #f1f4ff);
+}
+
+/* === Cards === */
+.form-container,
+.jobs-list,
+.chart-container {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-bottom: 25px;
+  border-left: 5px solid #6a11cb;
+  transition: 0.3s;
+}
+
+.form-container:hover,
+.jobs-list:hover,
+.chart-container:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* === Form Inputs === */
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #2575fc;
+  box-shadow: 0 0 8px rgba(37, 117, 252, 0.3);
+  outline: none;
+}
+
+/* === Buttons === */
+.btn {
+  background: linear-gradient(90deg, #ff8a00, #e52e71);
+  color: #fff;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(90deg, #e52e71, #ff8a00);
+}
+
+/* === Jobs === */
+.job-item {
+  border-bottom: 1px solid #eee;
+  padding: 15px 0;
+}
+
+.job-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: #6a11cb;
+}
+
+.job-company {
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.job-description {
+  margin-bottom: 8px;
+  color: #444;
+}
+
+.job-date {
+  font-size: 14px;
+  color: #999;
+}
+
+/* === Alerts === */
+.alert {
+  padding: 10px 15px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.alert-danger {
+  background: linear-gradient(90deg, #ff4e50, #f9d423);
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(255, 78, 80, 0.3);
+}
+
+/* === Responsive === */
+@media (max-width: 768px) {
+  .dashboard {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    text-align: center;
+    padding: 15px;
+  }
+
+  .sidebar a {
+    display: inline-block;
+    margin: 5px;
+  }
+}
